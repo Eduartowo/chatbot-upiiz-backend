@@ -1,0 +1,1442 @@
+{
+  "preguntas_frecuentes": [
+    {
+      "intencion": "info_ubicacion",
+      "palabras_clave": [
+        "donde",
+        "ubicacion",
+        "llegar",
+        "direccion",
+        "encuentra",
+        "mapa"
+      ],
+      "respuesta_bot": "La UPIIZ está ubicada en Blvd. del Bote S/N, Cerro del Gato, Ejido de la Escondida, Zacatecas."
+    },
+    {
+      "intencion": "info_costos",
+      "palabras_clave": [
+        "costo",
+        "precio",
+        "pagar",
+        "cuota",
+        "colegiatura",
+        "inscripción",
+        "dinero",
+        "cuanto"
+      ],
+      "respuesta_bot": "Al ser el IPN una institución pública, no se pagan colegiaturas mensuales. Generalmente, solo se solicita una aportación voluntaria o donativo al momento de la inscripción al semestre."
+    },
+    {
+      "intencion": "proceso_admision",
+      "palabras_clave": [
+        "admision",
+        "examen",
+        "ingresar",
+        "convocatoria",
+        "registro",
+        "fechas"
+      ],
+      "respuesta_bot": "El proceso arranca con la convocatoria anual. Debes registrarte en línea, obtener tu ficha, realizar el donativo y presentar el examen de admisión."
+    },
+    {
+      "intencion": "info_contacto",
+      "palabras_clave": ["telefono", "contacto", "correo", "llamar", "dudas", "info", "ayuda"],
+      "respuesta_bot": "Puedes comunicarte a la UPIIZ al teléfono 492 924 24 19 o acercarte a la subdirección de servicios educativos."
+    }
+  ],
+  "preguntas_perfil": [
+    {
+      "id": "MEC_1",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "Cuando piensas en crear tecnología, ¿qué te entusiasma más?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar y construir un objeto físico (un brazo robótico, una máquina automatizada) que interactúe directamente con el mundo real.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Crear software, aplicaciones, páginas web o algoritmos inteligentes basados puramente en código y datos.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "MEC_2",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "¿Cómo te sientes respecto a trabajar con herramientas, diseñar piezas en 3D, entender mecanismos mecánicos y procesos de manufactura (torno, fresadora, soldadura)?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me llama la atención entender cómo se mueven las máquinas y diseñar sus componentes físicos.",
+          "pesos": { "Mecatrónica": 3, "Metalúrgica": 1 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No me interesa la mecánica ni diseñar piezas físicas; prefiero centrarme en procesos químicos, biológicos o puramente digitales.",
+          "pesos": { "Alimentos": 1, "Ambiental": 1, "Sistemas Computacionales": 1, "Inteligencia Artificial": 1 },
+          "redireccion_inmediata": "Otros"
+        }
+      ]
+    },
+    {
+      "id": "MEC_3",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "Si tuvieras que trabajar en una planta industrial, ¿qué área te resultaría más fascinante?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar los sistemas de control automático, la programación de los robots de la línea y los sensores de la maquinaria.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Controlar la composición química y propiedades de los metales o materiales desde su extracción.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Supervisar la producción, conservación y empaque de productos de consumo masivo o alimentos.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        }
+      ]
+    },
+    {
+      "id": "MEC_4",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "¿Te interesa aprender a diseñar circuitos eléctricos, soldar componentes, usar sensores y programar microcontroladores (como Arduino o chips industriales)?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sí, me fascina cómo el software se conecta con el hardware para darle 'vida' a los circuitos.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No, me interesa más el desarrollo de software a gran escala o la gestión de redes de computadoras.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        }
+      ]
+    },
+    {
+      "id": "MEC_5",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "¿Cuál es tu postura frente al uso intensivo de la Física (Mecánica de cuerpos, electricidad, termodinámica) combinada fuertemente con las Matemáticas?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me gusta y me siento cómodo aplicando la física para resolver problemas de movimiento y energía.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero un enfoque más inclinado hacia las ciencias biológicas, la ecología y la química.",
+          "pesos": { "Ambiental": 2, "Alimentos": 2 },
+          "redireccion_inmediata": "Ambiental_Alimentos"
+        }
+      ]
+    },
+    {
+      "id": "MEC_6",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "¿Te interesaría aprender a programar y diseñar sistemas que se autorregulen solos en tiempo real, como el piloto automático de un dron o el control de temperatura de un reactor industrial?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sí, me fascina la idea de usar matemáticas y algoritmos para que las máquinas reaccionen y corrijan su comportamiento por sí mismas.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero programar sistemas de software que procesen datos, almacenen información o ejecuten aplicaciones web y móviles.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "MEC_7",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "En el entorno de una fábrica inteligente, ¿qué tipo de tecnología te gustaría dominar y configurar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Los controladores lógicos programables (PLCs), las redes industriales de comunicación y los tableros eléctricos que manejan las bandas transportadoras y brazos robóticos.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Los servidores en la nube, los modelos de aprendizaje automático (Machine Learning) y las bases de datos que analizan la productividad de la empresa.",
+          "pesos": { "Inteligencia Artificial": 2, "Sistemas Computacionales": 2 },
+          "redireccion_inmediata": "IA_ISC"
+        }
+      ]
+    },
+    {
+      "id": "MEC_8",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "Al diseñar una pieza para una máquina, ¿qué simulación o análisis te interesaría más realizar en la computadora?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evaluar si los engranes, bielas y materiales van a soportar las fuerzas, el desgaste físico y el movimiento continuo sin romperse.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Evaluar el impacto ambiental, las emisiones de gases o el tratamiento de residuos que genera el proceso de fabricación.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "MEC_9",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "Cuando piensas en un 'Robot', ¿en qué aspecto de su desarrollo te gustaría especializarte?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "En su cinemática y dinámica; es decir, calcular con precisión matemática cómo deben girar sus articulaciones y motores físicos para que el brazo llegue exactamente a una coordenada del espacio.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "En su 'mente virtual'; es decir, entrenar una red neuronal para que el robot reconozca caras, procese lenguaje natural o tome decisiones lógicas complejas.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        }
+      ]
+    },
+    {
+      "id": "MEC_10",
+      "cuestionario_origen": "Mecatrónica",
+      "texto": "Al trabajar con fluidos y energía térmica (calor), ¿qué tipo de aplicación te llama más la atención?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar sistemas hidráulicos, neumáticos y de transferencia de calor para mover pistones pesados y enfriar maquinaria industrial.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Estudiar las reacciones químicas, los fenómenos de fermentación o la purificación biológica de fluidos y sustancias.",
+          "pesos": { "Alimentos": 2, "Ambiental": 2 },
+          "redireccion_inmediata": "Alimentos_Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "IA_1",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "Cuando piensas en crear tecnología que resuelva un problema real, ¿Qué tipo de solución te entusiasma más diseñar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Un sistema que aprenda de datos históricos para predecir enfermedades, detectar fraudes o personalizar recomendaciones de forma autónoma.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Un brazo robótico controlado por sensores y motores que interactúe directamente con objetos físicos.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Una plataforma web empresarial con base de datos relacional que gestione inventarios o transacciones.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        }
+      ]
+    },
+    {
+      "id": "IA_2",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "¿Cómo te sientes respecto a trabajar con una gran cantidad de datos, recolectándolos, limpiándolos, explorándolos estadísticamente y alimentando modelos matemáticos con ellos?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me parece fascinante encontrar patrones ocultos y construir modelos que aprendan y generalicen por sí solos.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Me interesa más analizar muestras de suelo o agua, medir contaminantes y modelar el impacto ambiental.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        },
+        {
+          "inciso": "C",
+          "texto": "Prefiero trabajar con propiedades físicas de materiales: dureza, punto de fusión o estructura cristalina.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        }
+      ]
+    },
+    {
+      "id": "IA_3",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "Si pudieras elegir el área de trabajo en una empresa de tecnología avanzada, ¿en cuál te imaginas aportando más valor?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Entrenando redes neuronales, ajustando parámetros y evaluándolos con precisión.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Programando placas, configurando sensores y manteniendo robots de línea.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "En el laboratorio de control de calidad, verificando la composición química y microbiológica de productos.",
+          "pesos": { "Alimentos": 2, "Ambiental": 2 },
+          "redireccion_inmediata": "Alimentos_Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "IA_4",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "¿Te interesa estudiar matemáticas con el objetivo específico de comprender y construir algoritmos de aprendizaje automático?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sí, entender la matemática detrás del descenso del gradiente, las matrices de covarianza y las distribuciones bayesianas me parece apasionante.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero las matemáticas orientadas a mecánica de sólidos y fluidos, electricidad o dinámica de sistemas para controlar máquinas.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Me inclino más por la química y la termodinámica aplicadas al procesamiento de materiales o alimentos.",
+          "pesos": { "Metalúrgica": 2, "Alimentos": 2 },
+          "redireccion_inmediata": "Metalúrgica_Alimentos"
+        }
+      ]
+    },
+    {
+      "id": "IA_5",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "Cuando escuchas términos como 'red neuronal', 'modelo de lenguaje' o 'visión por computadora', ¿cuál es tu reacción inmediata?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Quiero entender exactamente cómo funcionan por dentro, implementarlos desde cero y mejorarlos para aplicaciones reales.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Me parecen interesantes como herramienta, pero prefiero enfocarme en el hardware o la infraestructura física que los soporta.",
+          "pesos": { "Mecatrónica": 2, "Sistemas Computacionales": 2 },
+          "redireccion_inmediata": "Mecatrónica_ISC"
+        },
+        {
+          "inciso": "C",
+          "texto": "Entiendo su utilidad, pero prefiero trabajar con procesos físicos o químicos tangibles en laboratorio o campo.",
+          "pesos": { "Ambiental": 1, "Alimentos": 1, "Metalúrgica": 1 },
+          "redireccion_inmediata": "Laboratorio"
+        }
+      ]
+    },
+    {
+      "id": "IA_6",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "¿Te entusiasma la idea de diseñar sistemas capaces de tomar decisiones autónomas sin intervención humana directa, como un sistema de conducción autónoma?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sí; crear software que imite o supere capacidades cognitivas humanas es mi mayor motivación.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero sistemas deterministas donde el operador humano controla el comportamiento de la máquina en todo momento.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Me motiva más el desarrollo de aplicaciones web o móviles con lógica de negocio bien definida.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        }
+      ]
+    },
+    {
+      "id": "IA_7",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "Al estudiar el comportamiento de los fluidos y la transferencia de calor, ¿qué aplicación te resulta más relevante para tu carrera?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Comprender cómo optimizar el consumo energético de centros de datos y servidores que ejecutan modelos de Inteligencia Artificial.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Diseñar sistemas hidráulicos y neumáticos de alta presión para actuar sobre maquinaria pesada.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Analizar la dispersión de contaminantes en atmósfera y cuerpos de agua para diseñar planes de remediación.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "IA_8",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "¿Qué tipo de programación te genera más entusiasmo al practicarlo?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Programar en Python: construir pipelines de datos, entrenar y evaluar modelos con TensorFlow o PyTorch y desplegar APIs de predicción.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Programar microcontroladores en C/C++ o lenguaje ladder para controlar señales, motores y actuadores físicos.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Desarrollar aplicaciones full-stack con frameworks web, bases de datos SQL y despliegue en servidores.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        }
+      ]
+    },
+    {
+      "id": "IA_9",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "¿En qué tipo de reto de investigación o innovación te gustaría trabajar al graduarte?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Desarrollar un modelo de Procesamiento de Lenguaje Natural (NLP) para detectar noticias falsas o un sistema de visión que identifique defectos en manufactura.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Optimizar la composición de una aleación metálica para que resista corrosión en ambientes marinos.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Diseñar un biorreactor para producir biogás a partir de residuos orgánicos urbanos.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "IA_10",
+      "cuestionario_origen": "Inteligencia Artificial",
+      "texto": "¿Cuál es tu postura frente a la experimentación iterativa, la incertidumbre de los resultados y el trabajo colaborativo en equipos multidisciplinarios de tecnología?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me entusiasma iterar sobre hipótesis, fallar rápido, aprender del error y mejorar gradualmente el desempeño de un modelo.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero procesos de ingeniería con parámetros físicos bien definidos y resultados deterministas y reproducibles.",
+          "pesos": { "Mecatrónica": 2, "Metalúrgica": 2 },
+          "redireccion_inmediata": "Ingeniería_Física"
+        },
+        {
+          "inciso": "C",
+          "texto": "Me motiva más seguir protocolos estrictos de laboratorio o normas de calidad para garantizar la inocuidad de un producto.",
+          "pesos": { "Alimentos": 2, "Ambiental": 2 },
+          "redireccion_inmediata": "Protocolo_Lab"
+        }
+      ]
+    },
+    {
+      "id": "ISC_1",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "Cuando piensas en crear tecnología que resuelva un problema real, ¿qué tipo de solución te entusiasma más diseñar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Una plataforma web o aplicación móvil con base de datos, lógica de negocio y una interfaz intuitiva para miles de usuarios.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Un sistema que aprenda de datos y tome decisiones autónomas usando redes neuronales o modelos estadísticos.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Un dispositivo físico con sensores, motores y circuitos electrónicos que interactúe con el mundo real.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ISC_2",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Cómo te imaginas tu entorno de trabajo ideal en el día a día?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Frente a una computadora escribiendo y revisando código, diseñando arquitecturas de software y colaborando con un equipo de desarrollo ágil.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "En una planta industrial revisando tableros eléctricos, ajustando sensores y programando controladores de maquinaria.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "En campo o laboratorio tomando muestras, analizando contaminantes y gestionando el impacto ambiental de procesos industriales.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "ISC_3",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "Si pudieras elegir un proyecto de desarrollo tecnológico para trabajar durante un año, ¿cuál elegirías?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Construir el código de una red social: diseñar la base de datos, las APIs REST, la autenticación de usuarios y el despliegue en la nube.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Entrenar un modelo de Machine Learning para predecir el consumo eléctrico de una ciudad a partir de datos históricos.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Diseñar el sistema de control de un dron que se estabilice automáticamente usando giroscopios y motores.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ISC_4",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Cómo te sientes respecto a estudiar estructuras de datos, algoritmos de búsqueda, ordenamiento y complejidad computacional?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me parece el núcleo de la ingeniería de software; quiero dominarlos para escribir código eficiente y escalable.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Me interesan solo como herramienta; lo que realmente me apasiona es aplicarlos para entrenar modelos de aprendizaje profundo.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Prefiero centrarme en física, circuitos y señales antes que en la teoría abstracta de algoritmos.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ISC_5",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Qué área de la computación te genera más curiosidad y ganas de especializarte?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El desarrollo de software empresarial: arquitecturas de microservicios, bases de datos relacionales y no relacionales, y seguridad en aplicaciones web.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La inteligencia artificial aplicada: visión computacional, procesamiento de lenguaje natural y sistemas de recomendación.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Los sistemas embebidos: programar microcontroladores, FPGAs y optimizar código para hardware con recursos limitados.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ISC_6",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "Al estudiar redes de computadoras, ¿qué aplicación te resulta más interesante?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar y administrar la infraestructura de red de una empresa: switches, routers, firewalls, VPNs y políticas de ciberseguridad.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Configurar redes de comunicación industrial (Ethernet/IP, Modbus) que conecten PLCs, sensores y robots en una fábrica inteligente.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Desplegar clústeres de servidores en la nube que distribuyan el entrenamiento masivo de modelos de Inteligencia Artificial.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        }
+      ]
+    },
+    {
+      "id": "ISC_7",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Qué tipo de problema de ingeniería te generaría más satisfacción al resolverlo?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Detectar y corregir una vulnerabilidad crítica de inyección SQL en una aplicación bancaria que ponía en riesgo datos de millones de clientes.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Mejorar la precisión de un clasificador de imágenes médicas del 87% al 95% ajustando la arquitectura de su red neuronal.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Sustituir conservadores artificiales en un producto de panadería industrial por alternativas naturales que mantengan su vida de anaquel.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        }
+      ]
+    },
+    {
+      "id": "ISC_8",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Qué tipo de programación te genera más entusiasmo al practicarlo?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Desarrollar aplicaciones con Java, C# o TypeScript.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Programar en Python usando librerías de ciencia de datos como NumPy, Pandas, Scikit-learn o PyTorch para modelar fenómenos complejos.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Escribir código en C o lenguaje ensamblador para controlar directamente los registros y periféricos de un microcontrolador.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ISC_9",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Qué tipo de reto de innovación te gustaría liderar al graduarte?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Desarrollar un sistema ERP a medida para una cadena de distribución, integrando módulos de inventario, facturación electrónica y reportes en tiempo real.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Crear un asistente conversacional con Inteligencia Artificial capaz de responder preguntas complejas sobre legislación fiscal en lenguaje natural.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "Diseñar el sistema de control y navegación autónoma de un vehículo de inspección subacuática.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ISC_10",
+      "cuestionario_origen": "Sistemas Computacionales",
+      "texto": "¿Cuál es tu postura frente a las normativas, estándares y certificaciones de la industria del software?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me parece fundamental conocer metodologías ágiles y buenas prácticas de Dev para entregar software de calidad.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero las normativas de salubridad e inocuidad (NOMs) para garantizar que ningún consumidor se intoxique con un producto.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        },
+        {
+          "inciso": "C",
+          "texto": "Me interesan más las normas de emisiones, estudios de impacto ambiental y leyes de protección ecológica.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "MET_1",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Qué te entusiasma mas al pensar en el origen y desarrollo de las grandes tecnologías?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar, extraer y procesar las aleaciones metálicas avanzadas que soporten temperaturas extremas y esfuerzos mecánicos exigentes sin dañarse o deteriorarse.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Diseñar sistemas informáticos, algoritmos o redes neuronales que permitan controlar la navegación de los vehículos y maquinaria.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "MET_2",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Qué tal te parece la idea de trabajar en laboratorios químicos, plantas con fundiciones a altas temperaturas y estudiar la estructura interna de los materiales?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me entusiasma la idea de trabajar con metales líquidos, controlar tratamientos térmicos y modificar propiedades físicas de la materia.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero diseñar componentes mecánicos y/o robots.",
+          "pesos": { "Mecatrónica": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "Mecatrónica_IA"
+        }
+      ]
+    },
+    {
+      "id": "MET_3",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Cuál de estas áreas preferirías para pasar el día?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El área de fundición y refinación para controlar la composición de los metales desde que salen del mineral hasta convertirlos en producto comercial.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La programación de los robots de la línea, el mantenimiento de los sensores y la automatización de las bandas transportadoras.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "La supervisión del empaque, pasteurización y control microbiológico de productos de consumo masivo.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        }
+      ]
+    },
+    {
+      "id": "MET_4",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Te interesa aprender a usar reactivos químicos, procesos electroquímicos y soluciones liquidas para separar el oro, la plata o el cobre de la roca estéril?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Si, me interesa la hidrometalurgia y la purificación de metales haciendo uso de la química.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No, prefiero el análisis de ecosistemas, la gestión de residuos urbanos o el diseño de plantas de tratamiento de aguas residuales.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "MET_5",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Qué piensas del uso de la química combinada con la física de estado solido?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me parece interesante calcular puntos de fusión, diagramas de fase y la resistencia estructural de los materiales.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero un enfoque de programación donde no tenga que aplicar este tipo de conceptos en profundidad.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "MET_6",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Te interesa analizar el estado de un metal a nivel microscópico para investigar posibles causas de errores?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Si, me llama la atención usar microscopia avanzada y metalografía para alterar los cristales del metal y hacer que las estructuras sean mas seguras y eficientes.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero el desarrollo de software o sistemas de comercio electrónico que usen bases de datos.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "MET_7",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Qué tipo de tecnología te gustaría liderar en una planta minero-metalúrgica?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El control de calidad mediante pruebas destructivas y no destructivas para certificar que los metales producidos no tengan grietas internas.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El despliegue de redes de comunicación industrial, servidores en la nube y sensores IoT que conecten los sistemas de fabrica.",
+          "pesos": { "Mecatrónica": 2, "Sistemas Computacionales": 2 },
+          "redireccion_inmediata": "Mecatrónica_ISC"
+        }
+      ]
+    },
+    {
+      "id": "MET_8",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Qué tipo de análisis te gustaría mas realizar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Modelar el flujo del metal liquido en un molde para asegurar que se solidifique sin dejar defectos internos.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Monitorear y evaluar el impacto ambiental de las emisiones de gases o el almacenamiento de residuos mineros.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "MET_9",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "Cuando piensas en la palabra 'Aleación', ¿en qué aspecto te gustaría especializarte?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "En la receta atómica; es decir, calcular cuántos porcentajes exactos de carbono, cromo y níquel se necesitan para crear un acero inoxidable que resista el ácido de un reactor químico.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "En cómo utilizar modelos de Machine Learning y visión computacional para que un robot clasifique la chatarra de forma autónoma.",
+          "pesos": { "Inteligencia Artificial": 2, "Sistemas Computacionales": 2 },
+          "redireccion_inmediata": "IA_ISC"
+        }
+      ]
+    },
+    {
+      "id": "MET_10",
+      "cuestionario_origen": "Metalurgia",
+      "texto": "¿Qué reto te parece mas atractivo resolver?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Optimizar el reciclaje de las baterías de litio y chatarra electrónica para recuperar metales puros con el menor consumo de energía posible.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Estudiar los procesos de fermentación biológica para crear nuevos empaques biodegradables que sustituyan a los actuales.",
+          "pesos": { "Alimentos": 2, "Ambiental": 2 },
+          "redireccion_inmediata": "Alimentos_Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "ALI_1",
+      "cuestionario_origen": "Alimentos",
+      "texto": "Cuando piensas en innovar y crear, ¿qué te entusiasma más?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Desarrollar nuevos productos de consumo, mejorar su valor nutricional o alargar su tiempo de vida en el anaquel.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Crear software, entrenar modelos predictivos o diseñar algoritmos y páginas web.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        },
+        {
+          "inciso": "C",
+          "texto": "Diseñar y construir mecanismos físicos, piezas en 3D o robots que interactúen con el mundo real.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ALI_2",
+      "cuestionario_origen": "Alimentos",
+      "texto": "¿Cómo te sientes respecto a trabajar en un laboratorio?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me fascina; quiero analizar la química de los ingredientes y realizar cultivos microbiológicos.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Me interesa, pero enfocado en analizar muestras de agua, suelo y medir el impacto de la contaminación.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        },
+        {
+          "inciso": "C",
+          "texto": "Prefiero los talleres pesados para fundir materiales, probar la resistencia de los metales o armar circuitos.",
+          "pesos": { "Metalúrgica": 2, "Mecatrónica": 2 },
+          "redireccion_inmediata": "Metalúrgica_Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "ALI_3",
+      "cuestionario_origen": "Alimentos",
+      "texto": "Si tuvieras que trabajar en una planta industrial, ¿qué área te resultaría más fascinante?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Supervisar la producción, el control de calidad higiénico y la conservación de comida a gran escala.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Diseñar los sistemas de control automático y programar los robots de la línea de ensamblaje.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Controlar la extracción, aleación y las propiedades físicas de los metales desde su origen.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        }
+      ]
+    },
+    {
+      "id": "ALI_4",
+      "cuestionario_origen": "Alimentos",
+      "texto": "¿Cuál es tu postura frente al estudio intensivo de las ciencias exactas?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Disfruto mucho la Química (orgánica, analítica) y la Biología (microbiología, bioquímica).",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero la Física (mecánica, electricidad, electromagnetismo) combinada con Matemáticas.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Me inclino por la Lógica Matemática, la Estadística y las Matemáticas Discretas para programar.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "ALI_5",
+      "cuestionario_origen": "Alimentos",
+      "texto": "Al pensar en procesos industriales, ¿qué te genera más curiosidad?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La pasteurización, fermentación o deshidratación para asegurar que un producto sea seguro y sabroso.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Evaluar cómo los residuos de las fábricas impactan el ecosistema y diseñar sistemas de tratamiento.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        },
+        {
+          "inciso": "C",
+          "texto": "Los procesos de soldadura, fresado o el diseño asistido por computadora (CAD) para manufactura.",
+          "pesos": { "Mecatrónica": 2, "Metalúrgica": 2 },
+          "redireccion_inmediata": "Mecatrónica_Metalúrgica"
+        }
+      ]
+    },
+    {
+      "id": "ALI_6",
+      "cuestionario_origen": "Alimentos",
+      "texto": "En tu entorno ideal de desarrollo, ¿qué tipo de problemas te gustaría resolver?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sustituir conservadores artificiales por alternativas naturales o crear alimentos para dietas especiales.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Optimizar bases de datos, gestionar redes o crear arquitecturas de software empresarial.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        },
+        {
+          "inciso": "C",
+          "texto": "Enseñar a una computadora a reconocer imágenes, procesar lenguaje o tomar decisiones lógicas.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        }
+      ]
+    },
+    {
+      "id": "ALI_7",
+      "cuestionario_origen": "Alimentos",
+      "texto": "Al estudiar fluidos y transferencia de calor, ¿qué aplicación te resulta más interesante?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar intercambiadores de calor para enfriar lácteos o lograr la cristalización perfecta del chocolate.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Diseñar sistemas hidráulicos y neumáticos de alta presión para mover maquinaria pesada.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Analizar la dispersión de contaminantes en el aire o la dinámica de fluidos en ríos y océanos.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "ALI_8",
+      "cuestionario_origen": "Alimentos",
+      "texto": "Cuando escuchas sobre 'Tecnología aplicada', ¿en qué te gustaría especializarte?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "En usar bacterias o levaduras específicas para fermentar quesos, cervezas o yogures a nivel industrial.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "En dominar los controladores lógicos programables (PLCs) y tableros eléctricos de una fábrica inteligente.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "En el tratamiento químico y biológico de residuos tóxicos para su correcta disposición.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "ALI_9",
+      "cuestionario_origen": "Alimentos",
+      "texto": "Al analizar un material, ¿qué propiedades te interesa más comprender o modificar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sus propiedades sensoriales y reológicas: cómo fluye un aderezo, qué tan crujiente es una galleta.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Su dureza, conductividad eléctrica, resistencia mecánica y respuesta a tratamientos térmicos.",
+          "pesos": { "Metalúrgica": 2, "Mecatrónica": 2 },
+          "redireccion_inmediata": "Metalúrgica_Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Su nivel de biodegradabilidad, toxicidad y cómo se descompone en el medio ambiente.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "ALI_10",
+      "cuestionario_origen": "Alimentos",
+      "texto": "¿Qué te parece la idea de trabajar bajo normativas y auditorías estrictas?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me gusta la idea de garantizar la inocuidad alimentaria (NOMs) para que ningún consumidor se intoxique.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prefiero enfocarme en normativas de ciberseguridad, encriptación y protección de datos.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        },
+        {
+          "inciso": "C",
+          "texto": "Me interesa auditar las emisiones de gases, el uso del agua y cumplir con leyes de protección ecológica.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": "Ambiental"
+        }
+      ]
+    },
+    {
+      "id": "AMB_1",
+      "cuestionario_origen": "Ambiental",
+      "texto": "Cuando piensas en el impacto de tu trabajo en el mundo, ¿qué meta te entusiasma más?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Proteger los ecosistemas, reducir la contaminación y diseñar soluciones tecnológicas que promuevan la sostenibilidad.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Desarrollar aplicaciones de software, entrenar algoritmos predictivos y gestionar grandes bases de datos.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        },
+        {
+          "inciso": "C",
+          "texto": "Diseñar y construir máquinas automatizadas, brazos robóticos o analizar la resistencia física de diferentes materiales.",
+          "pesos": { "Mecatrónica": 2, "Metalúrgica": 2 },
+          "redireccion_inmediata": "Mecatrónica_Metalúrgica"
+        }
+      ]
+    },
+    {
+      "id": "AMB_2",
+      "cuestionario_origen": "Ambiental",
+      "texto": "¿Cómo te imaginas tu entorno ideal de trabajo físico y de campo?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Tomando muestras de agua o suelo al aire libre y luego analizándolas en un laboratorio para medir niveles de toxicidad.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "En un laboratorio enfocado en el control de calidad, analizando la química y los microorganismos de lo que consumimos.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        },
+        {
+          "inciso": "C",
+          "texto": "En un entorno puramente digital, trabajando frente a una computadora desarrollando arquitecturas y sistemas complejos.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "AMB_3",
+      "cuestionario_origen": "Ambiental",
+      "texto": "Si tuvieras que trabajar en una gran planta industrial, ¿qué área te resultaría más fascinante gestionar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Operar la planta de tratamiento de aguas residuales, controlar las emisiones de gases y auditar el manejo de residuos tóxicos.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Supervisar los hornos de fundición, la aleación de metales y los procesos químicos de extracción minera.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Programar los controladores lógicos (PLCs), reparar sistemas neumáticos y optimizar la velocidad de las bandas de producción.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        }
+      ]
+    },
+    {
+      "id": "AMB_4",
+      "cuestionario_origen": "Ambiental",
+      "texto": "¿Cuál es tu postura frente a la aplicación práctica de la Química y la Biología?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Me apasiona entender cómo los procesos biológicos y químicos pueden usarse para degradar basura o purificar ecosistemas dañados.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Me interesa utilizarlas para fermentar ingredientes, alargar la vida útil de los productos y entender las reacciones que dan sabor y textura.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        },
+        {
+          "inciso": "C",
+          "texto": "No me atraen mucho; prefiero la lógica matemática, los lenguajes de programación o la física mecánica y eléctrica.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2, "Mecatrónica": 2 },
+          "redireccion_inmediata": "Digital_Mecánico"
+        }
+      ]
+    },
+    {
+      "id": "AMB_5",
+      "cuestionario_origen": "Ambiental",
+      "texto": "De los siguientes grandes retos globales, ¿cuál te motiva más a resolver?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El cambio climático, la escasez de agua potable y la transición hacia energías limpias y renovables.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El desarrollo de inteligencias artificiales avanzadas y la automatización total de servicios digitales.",
+          "pesos": { "Inteligencia Artificial": 3 },
+          "redireccion_inmediata": "Inteligencia Artificial"
+        },
+        {
+          "inciso": "C",
+          "texto": "La seguridad alimentaria global, creando productos más nutritivos y duraderos para una población en crecimiento.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        }
+      ]
+    },
+    {
+      "id": "AMB_6",
+      "cuestionario_origen": "Ambiental",
+      "texto": "Al estudiar termodinámica y el comportamiento de los fluidos, ¿qué enfoque te resulta más interesante?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Analizar cómo se dispersan los gases contaminantes en la atmósfera o modelar cómo fluye el agua subterránea.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Diseñar sistemas hidráulicos de alta potencia o mecanismos de enfriamiento industrial para maquinaria pesada.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Estudiar los cambios de fase de los metales al someterlos a temperaturas extremas para alterar su dureza y estructura.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        }
+      ]
+    },
+    {
+      "id": "AMB_7",
+      "cuestionario_origen": "Ambiental",
+      "texto": "Si tuvieras que liderar un proyecto tecnológico, ¿cuál elegirías?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Diseñar un biorreactor para generar biogás a partir de desechos orgánicos, o un sistema de captación pluvial.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Crear la arquitectura del lado del servidor (backend) y las bases de datos para una nueva plataforma web.",
+          "pesos": { "Sistemas Computacionales": 3 },
+          "redireccion_inmediata": "Sistemas Computacionales"
+        },
+        {
+          "inciso": "C",
+          "texto": "Construir un vehículo autónomo que pueda esquivar obstáculos y estabilizarse mediante sensores y motores.",
+          "pesos": { "Mecatrónica": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "Mecatrónica_IA"
+        }
+      ]
+    },
+    {
+      "id": "AMB_8",
+      "cuestionario_origen": "Ambiental",
+      "texto": "¿Qué tipo de leyes, normativas o ética profesional te interesa más dominar?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Leyes de protección ecológica, estudios de impacto ambiental y normativas de límite de emisión de carbono.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Normas de salubridad e higiene (NOMs) estandarizadas para la producción, empacado y etiquetado comercial.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        },
+        {
+          "inciso": "C",
+          "texto": "Leyes de protección de datos personales, ciberseguridad y ética en el manejo de información digital.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        }
+      ]
+    },
+    {
+      "id": "AMB_9",
+      "cuestionario_origen": "Ambiental",
+      "texto": "¿De qué manera prefieres aplicar las Matemáticas y la Física en tu día a día?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Para modelar ciclos ecológicos, calcular caudales de ríos, evaluar sistemas de energía eólica o medir huellas de carbono.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Para calcular torques, fuerzas físicas, velocidades, y diseñar circuitos eléctricos o mecanismos móviles.",
+          "pesos": { "Mecatrónica": 3 },
+          "redireccion_inmediata": "Mecatrónica"
+        },
+        {
+          "inciso": "C",
+          "texto": "Para calcular la resistencia a la fatiga, la corrosión y las propiedades estructurales de distintos metales.",
+          "pesos": { "Metalúrgica": 3 },
+          "redireccion_inmediata": "Metalúrgica"
+        }
+      ]
+    },
+    {
+      "id": "AMB_10",
+      "cuestionario_origen": "Ambiental",
+      "texto": "¿Qué actividades prácticas o de laboratorio te llaman más la atención?",
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evaluar la calidad del aire, implementar paneles solares o usar bacterias para limpiar derrames de petróleo.",
+          "pesos": { "Ambiental": 3 },
+          "redireccion_inmediata": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Escribir líneas de código, configurar servidores en la nube y solucionar errores lógicos en el software.",
+          "pesos": { "Sistemas Computacionales": 2, "Inteligencia Artificial": 2 },
+          "redireccion_inmediata": "ISC_IA"
+        },
+        {
+          "inciso": "C",
+          "texto": "Modificar la textura de los ingredientes, cocinar a escala industrial y estandarizar recetas en grandes marmitas.",
+          "pesos": { "Alimentos": 3 },
+          "redireccion_inmediata": "Alimentos"
+        }
+      ]
+    }
+  ]
+}
+
